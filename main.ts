@@ -1,6 +1,8 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// One word, chosen for the sound it makes before its meaning lands:
+// wind moving through trees, heard in the word itself.
 const WORD: string = "psithurism";
 
 function validateWord(word: string): string {
